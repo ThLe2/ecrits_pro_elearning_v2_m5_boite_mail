@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Votre boîte mail — 15 h 00 — Écrits professionnels — @learning</title><style>
+:root{--prune:#8C1E70;--prune-fonce:#5E1349;--prune-clair:#F4E6EE;--accent:#C77BAA;
+ --vert:#283C28;--gris:#3C3C3C;--gris-moyen:#8A7A85;--filet:#E8DCE5;--creme:#FAF6F8;
+ --ok:#2F7A4F;--ko:#B23B3B;--amb:#B5852A;}
+*{box-sizing:border-box}
+body{margin:0;background:var(--creme);color:var(--gris);
+ font-family:"Nunito","Segoe UI",Helvetica,Arial,sans-serif;font-size:16px;line-height:1.62}
+.wrap{max-width:900px;margin:0 auto;padding:0 18px 60px}
+header.bandeau{background:var(--prune-fonce);color:#fff;padding:18px 0;border-bottom:4px solid var(--accent)}
+header.bandeau .wrap{padding-bottom:0}
+.chapitre{font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;color:#EAD3E3}
+.chapitre span{color:var(--accent);margin:0 6px}
+h1{font-family:Georgia,"Times New Roman",serif;font-size:27px;line-height:1.25;margin:8px 0 4px;color:#fff}
+.sous{color:#EAD3E3;font-size:14.5px;margin:0}
+h2{font-family:Georgia,"Times New Roman",serif;font-size:20px;color:var(--prune-fonce);
+ margin:34px 0 0;padding-bottom:8px;border-bottom:2px solid var(--filet)}
+h2 .num{color:var(--accent);margin-right:8px}
+h3{font-size:15px;color:var(--vert);margin:20px 0 8px;letter-spacing:.02em}
+.carte{background:#fff;border:1px solid var(--filet);border-radius:10px;padding:20px 22px;margin:18px 0;
+ box-shadow:0 1px 2px rgba(94,19,73,.05)}
+.enc{background:var(--prune-clair);border-left:5px solid var(--prune);padding:14px 18px;
+ border-radius:0 8px 8px 0;margin:18px 0;font-size:15.2px}
+.enc .t{display:block;font-size:11.5px;letter-spacing:.11em;text-transform:uppercase;
+ font-weight:800;color:var(--prune-fonce);margin-bottom:6px}
+.enc.al{background:#FBF4F4;border-left-color:var(--ko)}.enc.al .t{color:var(--ko)}
+.enc.ci{background:#FCF8F0;border-left-color:var(--amb)}.enc.ci .t{color:#8A6418}
+.situ{background:#FCF9FB;border:1px dashed var(--filet);border-radius:8px;padding:16px 18px;margin:16px 0;font-size:15.2px}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:16px 0}
+.duo>div{background:#fff;border:1px solid var(--filet);border-radius:9px;padding:15px 17px;font-size:14.8px}
+.duo .h{font-weight:800;color:var(--prune-fonce);margin-bottom:7px;font-size:14.5px}
+.tri{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:16px 0}
+.tri>div{background:#fff;border:1px solid var(--filet);border-radius:9px;padding:14px 15px;font-size:14.3px}
+.quad{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:16px 0}
+.quad>div{background:#fff;border:1px solid var(--filet);border-radius:9px;padding:12px 13px;font-size:13.6px}
+.quad .h{font-weight:800;color:var(--prune-fonce);margin-bottom:6px;font-size:13px;
+ text-transform:uppercase;letter-spacing:.04em}
+.tri .h{font-weight:800;color:var(--prune-fonce);margin-bottom:6px;font-size:13.5px;
+ text-transform:uppercase;letter-spacing:.05em}
+table{width:100%;border-collapse:collapse;margin:14px 0;font-size:14.8px;background:#fff}
+th,td{border:1px solid var(--filet);padding:9px 12px;text-align:left}
+thead th{background:var(--prune-clair);color:var(--prune-fonce);font-size:13.5px}
+tbody th{font-weight:600;color:var(--gris)}
+td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+tr.tot td,tr.tot th{background:#FBF3F8;font-weight:800;color:var(--prune-fonce)}
+.dl{display:inline-flex;align-items:center;gap:9px;background:var(--prune);color:#fff;text-decoration:none;
+ padding:11px 20px;border-radius:8px;font-weight:700;font-size:15px;margin:20px 0 4px}
+.dl:hover{background:var(--prune-fonce)}
+ol.q{padding-left:0;list-style:none;counter-reset:q}
+ol.q>li{margin:16px 0;padding-left:38px;position:relative}
+ol.q>li::before{counter-increment:q;content:counter(q);position:absolute;left:0;top:1px;
+ width:26px;height:26px;border-radius:50%;background:var(--prune-clair);color:var(--prune-fonce);
+ font-weight:800;font-size:14px;display:flex;align-items:center;justify-content:center}
+b,strong{color:var(--vert)}
+footer{text-align:center;font-size:12.5px;color:var(--gris-moyen);padding:26px 18px 12px;
+ border-top:1px solid var(--filet);margin-top:44px}
+@media(max-width:860px){.quad{grid-template-columns:1fr 1fr}}
+@media(max-width:640px){.duo,.tri,.quad{grid-template-columns:1fr}h1{font-size:22px}}
+@media print{body{background:#fff}.dl{display:none}header.bandeau{background:#5E1349 !important;-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+td{vertical-align:top}td:first-child{white-space:nowrap}thead th:first-child{width:22%}.bal{background:#fff;border:1px solid var(--filet);border-radius:10px;margin:16px 0;overflow:hidden}
+.bal-t{background:var(--prune-clair);color:var(--prune-fonce);font-weight:800;padding:10px 16px;font-size:14px}
+.li{display:block;width:100%;text-align:left;border:0;border-bottom:1px solid var(--filet);background:#fff;padding:10px 16px;font:inherit;font-size:14.5px;cursor:pointer;color:var(--gris)}
+.li:hover{background:#FCF9FB}.li:focus-visible{outline:3px solid var(--prune);outline-offset:-3px}.li.on{background:#FBF3F8;box-shadow:inset 5px 0 0 var(--prune)}
+.li .d{float:right;font-size:12.5px;color:#6E5F69}.li .o{display:block}.li.nl .e,.li.nl .o{font-weight:800}
+.tag{display:inline-block;background:var(--prune);color:#fff;border-radius:9px;font-size:11.5px;font-weight:800;padding:1px 9px;margin-left:8px}
+.msg{padding:16px 20px;border-top:3px solid var(--accent)}.msg h3{margin:0 0 4px;font-size:18px;color:var(--prune-fonce)}.msg .de{font-size:13.5px;color:#6E5F69;margin:0 0 12px}
+.fiche{background:#FCF8F0;border-left:5px solid var(--amb);padding:12px 16px;margin-top:14px;border-radius:0 8px 8px 0;font-size:14.5px}.fiche b{color:#7A5714}
+.fiche dl{display:grid;grid-template-columns:minmax(90px,max-content) 1fr;gap:4px 14px;margin:8px 0 0}.fiche dt{font-weight:700}.fiche dd{margin:0}
+header.bandeau h1{font-size:22px}</style></head><body>
+<header class="bandeau"><div class="wrap"><div class="chapitre">Écrits professionnels — @learning <span>/</span> Module 5</div><h1>Votre boîte mail — 15 h 00</h1><p class="sous">Ouvrez les messages, puis répondez dans la zone de rédaction du parcours</p></div></header>
+<div class="wrap"><div class="bal"><div class="bal-t">Boîte de réception — service client</div><div id="liste"></div><div class="msg" id="msg" aria-live="polite"></div></div><footer>TMK Performances - N° Siret : 49841924100027 - Code NAF : 8559A</footer></div><script>const D={"messages": [{"de": "Claire Noël", "quand": "14 h 58", "objet": "Taille d'un moule", "corps": ["Bonjour,", "Quel est le diamètre du moule à charlotte ? Rien d'urgent, je prépare ma liste d'achats.", "Claire Noël"]}, {"de": "Paul Henry", "quand": "14 h 51", "objet": "Remboursement du wok", "corps": ["Bonjour,", "J'ai acheté un wok il y a deux mois, commande n° 60590. Je l'ai utilisé, mais il est trop grand pour ma plaque. Je souhaite être remboursé. Pouvez-vous me répondre demain au plus tard ?", "Paul Henry"], "fiche": {"titre": "Fiche commande n° 60590", "lignes": [["Client", "M. Paul Henry"], ["Article", "Wok Orient, livré il y a deux mois et utilisé"], ["Délai de retour", "Trente jours : dépassé"], ["Décision", "Remboursement impossible"], ["Alternative", "Reprise du wok contre un bon d'achat valable trois mois"], ["Pour accepter", "Répondre au mail"]]}}, {"de": "Hugo", "quand": "14 h 47", "objet": "Repas d'équipe", "corps": ["Salut !", "As-tu une idée de restaurant pour le repas du mois prochain ?", "Hugo"]}, {"de": "Inès Costa", "quand": "14 h 40", "objet": "Débitée deux fois", "corps": ["Bonjour,", "Ma commande de ce matin a été débitée deux fois sur mon compte. Merci de corriger cette erreur.", "Inès Costa"]}, {"de": "Nadia Keller, responsable", "quand": "14 h 32", "objet": "Nombre de retours de la semaine", "corps": ["Bonjour,", "Pouvez-vous m'envoyer le nombre de retours de la semaine avant 17 h ?", "Nadia"]}, {"de": "Marc Bailly", "quand": "14 h 30", "objet": "Mauvaise adresse !", "corps": ["Bonjour,", "Mon colis part à 16 h, et je viens de voir que l'adresse est fausse. Après le départ, il sera trop tard. Pouvez-vous la corriger ?", "Marc Bailly"]}, {"de": "Service courrier", "quand": "11 h 15", "objet": "Lettre reçue de Mme Bonnet", "corps": ["Une cliente nous a écrit par la poste. Elle n'a pas d'adresse mail et attend une lettre.", "« Je vous demande d'annuler ma commande n° 60577 et de me rembourser. Colette Bonnet »"], "fiche": {"titre": "Fiche commande n° 60577", "lignes": [["Cliente", "Mme Colette Bonnet, 8 rue du Port, 59140 Dunkerque"], ["Décision", "Commande annulée"], ["Remboursement", "Par virement, sous dix jours"], ["Expéditeur", "Comptoir Mélusine, service client, 12 rue du Moulin, 59000 Lille"]]}}]};const L=document.getElementById('liste'),M=document.getElementById('msg');
+const lus={};function ouvrir(i){lus[i]=1;const m=D.messages[i];
+ [...L.children].forEach((b,k)=>{b.classList.toggle('on',k===i);b.classList.toggle('nl',!lus[k]);b.setAttribute('aria-current',k===i)});
+ M.innerHTML='<h3></h3><p class="de"></p>'+m.corps.map(()=>'<p class="p"></p>').join('');
+ M.querySelector('h3').textContent=m.objet;M.querySelector('.de').textContent='De : '+m.de+' · '+m.quand;
+ M.querySelectorAll('.p').forEach((p,k)=>p.textContent=m.corps[k]);
+ if(m.fiche){const f=document.createElement('div');f.className='fiche';f.innerHTML='<b></b><dl></dl>';f.querySelector('b').textContent=m.fiche.titre;
+  m.fiche.lignes.forEach(([a,b])=>{const t=document.createElement('dt'),d=document.createElement('dd');t.textContent=a;d.textContent=b;f.querySelector('dl').append(t,d)});M.append(f)}}
+D.messages.forEach((m,i)=>{const b=document.createElement('button');b.type='button';b.className='li nl';
+ b.innerHTML='<span class="d"></span><span class="e"></span>'+(m.atraiter?'<span class="tag">À traiter</span>':'')+'<span class="o"></span>';
+ b.querySelector('.d').textContent=m.quand;b.querySelector('.e').textContent=m.de;b.querySelector('.o').textContent=m.objet;b.onclick=()=>ouvrir(i);L.append(b)});
+ouvrir(Math.max(0,D.messages.findIndex(m=>m.atraiter)));</script></body></html>
